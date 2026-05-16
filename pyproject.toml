@@ -18,3 +18,8 @@ classifiers = [
 
 [project.urls]
 Repository = "https://github.com/metixxx/ComfyUI-Generation-Time"
+
+[tool.comfy]
+PublisherId = "metixxx"
+DisplayName = "Generation Time - Meti"
+Icon = "https://raw.githubusercontent.com/metixxx/ComfyUI-Generation-Time/main/images/node-example.png"
