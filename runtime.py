@@ -39,7 +39,7 @@ class GlobalTimer:
         cls.workflow_start_time = None
 
 
-class GenerationTime:
+class MetiGenerationTime:
     timer = GlobalTimer()
 
     @classmethod
@@ -47,7 +47,7 @@ class GenerationTime:
         return {
             "required": {
                 "input_any": (any, {'forceInput': True}),
-                "input_string": ("STRING", {"default": "Generation", "multiline": False}),
+                "input_string": ("STRING", {"default": "Generation Time", "multiline": False}),
             }
         }
     
@@ -78,9 +78,9 @@ execution.PromptExecutor.execute = new_execute
 
 
 NODE_CLASS_MAPPINGS = {
-    "GenerationTime": GenerationTime,
+    "MetiGenerationTime": MetiGenerationTime,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "GenerationTime": "⏱️ Generation Time",
+    "MetiGenerationTime": "⏱️ Generation Time",
 }

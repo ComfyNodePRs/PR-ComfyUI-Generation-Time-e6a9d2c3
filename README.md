@@ -17,7 +17,7 @@ A custom node for ComfyUI that outputs the total execution time of your workflow
    
    Clone this repository:
    ```
-   git clone https://github.com/metixxx/ComfyUI-Generation-Time-Meti.git
+   git clone https://github.com/metixxx/ComfyUI-Generation-Time.git
    ```
 
 3. Restart ComfyUI
@@ -75,11 +75,11 @@ In the example above, the node is placed after WD14Tagger and CR Overlay Text, b
 ## Credits
 
 - **Original Project:** [Shannooty/ComfyUI-Timer-Nodes](https://github.com/Shannooty/ComfyUI-Timer-Nodes) - The foundation and core logic
-- **Maintainer:** [Metixxx](https://github.com/metixxx/ComfyUI-Generation-Time-Meti)
+- **Maintainer:** [Metixxx](https://github.com/metixxx/ComfyUI-Generation-Time)
 
 ## Repository
 
-🔗 **GitHub:** [https://github.com/metixxx/ComfyUI-Generation-Time-Meti](https://github.com/metixxx/ComfyUI-Generation-Time-Meti)
+🔗 **GitHub:** [https://github.com/metixxx/ComfyUI-Generation-Time-Meti](https://github.com/metixxx/ComfyUI-Generation-Time)
 
 ## License
 

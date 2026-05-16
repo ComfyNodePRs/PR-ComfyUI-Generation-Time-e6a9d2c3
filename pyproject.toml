@@ -3,8 +3,8 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "comfyui-generation-time-meti"
-version = "1.0.0"
+name = "comfyui-generation-time"
+version = "1.0.1"
 description = "ComfyUI node that outputs workflow execution time"
 readme = "README.md"
 license = {text = "MIT"}
@@ -17,4 +17,4 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/metixxx/ComfyUI-Generation-Time-Meti"
+Repository = "https://github.com/metixxx/ComfyUI-Generation-Time"
